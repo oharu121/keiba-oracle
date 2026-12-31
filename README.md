@@ -54,7 +54,7 @@ A multi-agent system that demonstrates transparent AI decision-making using Lang
 ### Prerequisites
 
 - Python 3.12+
-- Node.js 18+
+- Node.js 22.19+
 - [pnpm](https://pnpm.io/) (Node.js package manager)
 - [uv](https://github.com/astral-sh/uv) (Python package manager)
 - Google API Key (for Gemini)
