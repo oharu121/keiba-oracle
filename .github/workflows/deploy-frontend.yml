@@ -17,7 +17,7 @@ on:
     branches: [main]
     paths:
       - 'web/**'
-      - '.github/workflows/deploy-web.yml'
+      - '.github/workflows/deploy-frontend.yml'
   pull_request:
     branches: [main]
     paths:
